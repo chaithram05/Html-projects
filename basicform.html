@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <fieldset>
+            <table>
+                <tr>
+            <legend>Signup</legend>
+            <td><label for="username">Username</label></td>
+            <td><input type="text" id="username" placeholder="Enter a username" required></td>
+            </tr>
+            <tr>
+            <td><label for="password">Password</label></td>
+            <td><input type="password" id="password"  placeholder="Enter password" required></td>
+            </tr>
+            <tr>
+            <td><label for="phno">Phone number</label></td>
+            <td><input type="tel" id="phno" placeholder="Enter phone number" minlength="10" maxlength="10"></td>
+            </tr>
+            <tr>
+            <td><label for="age">Enter age</label></td>
+            <td><input type="number" min="18" max="30" id="age"></td>
+            </tr>
+            <tr>
+            <td><label for="email">Enter Email</label></td>
+            <td><input type="email" id="email" placeholder="Enter email"></td>
+            </tr>
+            <tr>
+            <td><label for="gender">Gender</label></td>
+            <td><input type="radio" name="gender" id="gender">Male</td>
+            <td><input type="radio" name="gender" id="gender">Female</td>
+            <td><input type="radio" name="gender" id="others">Others</td>
+            </tr>
+            <tr>
+            <td><label for="sports">Select Sports</label></td>
+            <td><input type="checkbox" checked>Cricket</td>
+            <td><input type="checkbox">Badmiton</td>
+            <td><input type="checkbox">Hockey</td>
+            <td><input type="checkbox">Football</td>
+            <td><input type="checkbox">Volleyball</td>
+            </tr>
+            <tr>
+            <td><label for="dob">Date of Birth</label></td>
+            <td><input type="datetime-local" id="dob"></td>
+             </tr>
+             <tr>
+             <td><label for="address">Enter address</label></td>
+             <td><textarea id="address" cols="15" rows="3"></textarea></td>
+             </tr>
+             <tr>
+             <td><label for="state">Select State</label></td>
+             <td><select id="">
+                <option value="">----Select a State---</option>
+                <option value="Karnataka">Karnataka</option>
+                <option value="Tamil nadu">Tamil nadu</option>
+                <option value="Andhrapradesh">Andhrapradesh</option>
+                <option value="Goa">Goa</option>
+                <option value="Kerala">Kerala</option></td>
+             </select>
+               </tr>
+               <tr>
+             <td><label for="Qspiders Branch">Qspiders Branch</label></td>
+             <td><input type="text" id="branch" value="Qspiders Mysore"></td>
+             </tr>
+             <tr>
+             <td><label for="resume">Upload your resume</label></td>
+             <td><input type="file" id="resume" accept=".png,.pdf"></td>
+             </tr>
+             <tr>
+             <td><label for="color">SelectColor</label></td>
+             <td><input type="color" id="color"></td>
+             </tr>
+             <tr>
+             <td><label for="range">Select Range</label></td>
+             <td><input type="range" id="range"></td>
+             </tr>
+             <tr>
+             <td><label for="image">Upload Image</label></td>
+             <td><input type="image" height="50px" width="50px" src="./nature.jpg" alt=""></td>
+             </tr>
+             <tr>
+             <td><label for="week">Select week</label></td>
+             <td><input type="week" id="week"></td>
+             </tr>
+             <tr>
+             <td><label for="month">Select Month</label></td>
+             <td><input type="month" id="month"></td>
+             </tr>
+             <tr>
+             <td><label for="url">Enter Git hub URL</label></td>
+             <td><input type="url" id="url" placeholder="Enter Github URL"></td>
+             </tr>
+             <tr>
+            <td><button>submit</button></td>
+            <td><button>cancel</button></td>
+            </tr>
+        </fieldset>
+    </form>
+    
+</body>
+</html>
