@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="myform">
+        <fieldset>
+            <table>
+                <legend>Login</legend>
+                <tr>
+                    <td><label>username:</label></td>
+                    <td><input type="text" placeholder="Enter a username"></td></tr>
+                  <tr>
+                    <td><label>Password:</label></td>
+                    <td><input type="password" placeholder="Enter password"></td></tr>
+                    <tr>
+                    <a href="#" id="forgotPassword.html">Forgot Password?</a>
+                    </tr>
+                    <!-- <tr>
+                        <td><label>age:</label></td>
+                        <td><input type="number" min="18" max="40"></td>
+                    </tr> -->
+                    <tr>
+                    <td><button id="cancelBtn" type="Button">Cancel</button></td>
+                    <td><button>Submit</button></td>
+                    </tr>
+            </table>
+        </fieldset>
+    </form>
+    <script>
+        // Submitbutton
+        document.getElementById("myform").addEventListener("submit",function(event){
+            event.preventDefault();
+            // alert("Application Submitted successfully!...");
+            // window.location.href="index.html";
+            let result=confirm("Do you want to submit the application?");
+            if(result){
+                alert("Application Created successfully");
+                window.location.href="index.html";
+            }else{
+                alert("Application submission cancelled")
+            }
+        });
+        //cancel
+        document.getElementById('cancelBtn').addEventListener('click',function(){
+            alert("Cancelled");
+        });
+        document.getElementById("forgotPassword").addEventListener("click", function(event) {
+    event.preventDefault();
+
+    let email = prompt("Enter your registered email:");
+
+    if (email === null || email === "") {
+        alert("Email cannot be empty.");
+    } else {
+        alert("Password reset link has been sent to " + email);
+    }
+});
+    </script>
+
+</body>
+</html>
